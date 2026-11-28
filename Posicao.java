@@ -1,3 +1,5 @@
+package bomberman;
+
 public abstract class Posicao{
   private int posicaoI;
   private int posicaoJ;
