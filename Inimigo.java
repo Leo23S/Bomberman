@@ -4,10 +4,9 @@ package bomberman;
 public abstract class Inimigo extends Posicao{
     private int velocidade;
 
-    public Inimigo(int velocidade, int posicaoI, int posicaoJ) {
+    public Inimigo(int velocidade, int I, int J) {
         this.velocidade = velocidade;
-        this.posicaoI = posicaoI;
-        this.posicaoJ = posicaoJ;
+        super(I, J);
     }
     
     public int getVelocidade() {
