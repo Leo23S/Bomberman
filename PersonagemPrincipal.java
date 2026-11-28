@@ -7,10 +7,10 @@ public class PersonagemPrincipal extends Posicao{
 
     
     public PersonagemPrincipal(int I, int J) {
+        super(I, J);
         this.vidas = 3;
         this.qtdBombasSimultaneas = 1;
         this.raioExplosao = 1;
-        super(I, J);
     }
 
     public int getVidas() {
