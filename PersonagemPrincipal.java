@@ -5,10 +5,12 @@ public class PersonagemPrincipal extends Posicao{
     private int qtdBombasSimultaneas;
     private int raioExplosao;
 
-    public PersonagemPrincipal() {
+    
+    public PersonagemPrincipal(int I, int J) {
         this.vidas = 3;
         this.qtdBombasSimultaneas = 1;
         this.raioExplosao = 1;
+        super(I, J);
     }
 
     public int getVidas() {
