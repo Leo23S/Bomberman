@@ -5,8 +5,8 @@ public abstract class Inimigo extends Posicao{
     private int velocidade;
 
     public Inimigo(int velocidade, int I, int J) {
-        this.velocidade = velocidade;
         super(I, J);
+        this.velocidade = velocidade;
     }
     
     public int getVelocidade() {
