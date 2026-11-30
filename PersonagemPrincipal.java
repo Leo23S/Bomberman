@@ -19,10 +19,20 @@ public class PersonagemPrincipal extends Posicao{
 
     public void setVidas(int vidas) {
         if(vidas < 0){
-            this.vidas = 0;          //Vida não pode ser < 0
+           throw new ValorInvalidoException("Vidas não pode ser negativa: " + vidas);       
         }else{
             this.vidas = vidas;
         }
+    }
+
+     public void perderVida() {
+        if (vidas > 0) {
+            vidas--;
+        }
+    }
+
+     public boolean estaMorto() {
+        return vidas == 0;
     }
 
     public int getQtdBombasSimultaneas() {
@@ -31,10 +41,14 @@ public class PersonagemPrincipal extends Posicao{
 
     public void setQtdBombasSimultaneas(int qtdBombasSimultaneas) {
         if(qtdBombasSimultaneas < 1){  
-            this.qtdBombasSimultaneas = 1;  //Quantidade de bombas simultâneas não pode ser < 1
+            throw new ValorInvalidoException("Quantidade de bombas deve ser pelo menos 1: " + qtdBombasSimultaneas);  //Quantidade de bombas simultâneas não pode ser < 1
         }else{
             this.qtdBombasSimultaneas = qtdBombasSimultaneas;
         }
+    }
+
+    public void ganharBomba() {
+        qtdBombasSimultaneas++;
     }
 
     public int getRaioExplosao() {
@@ -43,10 +57,14 @@ public class PersonagemPrincipal extends Posicao{
 
     public void setRaioExplosao(int raioExplosao) {
         if(raioExplosao < 1){
-            this.raioExplosao = 1;   //Raio não pode ser < 1
+            throw new ValorInvalidoException("Raio de explosão deve ser pelo menos 1: " + raioExplosao);   //Raio não pode ser < 1
         }
         else{
             this.raioExplosao = raioExplosao;
         }
+    }
+
+    public void ganharRaio() {
+        raioExplosao++;
     }
 }
